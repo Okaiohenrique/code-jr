@@ -66,18 +66,18 @@ if (isset($_POST['submit'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Editar Perfil</title>
-    <link rel="stylesheet" href="css/editar-perfil.css">
+    <link rel="stylesheet" href="../css/editar-perfil.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
         <nav class="navbar">
-            <div class="logo"><a href="index.php">CODE-JR</a></div>
+            <div class="logo"><a href="../index.php">CODE-JR</a></div>
             <ul class="nav-links">
-                <li><a href="area-do-aluno.php">Área do Aluno</a></li>
-                <li><a href="logout.php">Sair</a></li>
-                <li><a href="area-do-aluno.php">Voltar</a></li>
+                <li><a href=".../area-do-aluno/area-do-aluno.php">Área do Aluno</a></li>
+                <li><a href="../logout/logout.php">Sair</a></li>
+                <li><a href="../area-do-aluno/area-do-aluno.php">Voltar</a></li>
             </ul>
         </nav>
     </header>

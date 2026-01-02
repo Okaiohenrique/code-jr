@@ -52,15 +52,15 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["q1"])) {
 
     <header>
         <nav class="navbar">
-            <div class="logo"><a href="index.php">CODE-JR</a></div>
+            <div class="logo"><a href="../index.php">CODE-JR</a></div>
             <button class="hamburger" id="hamburger">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
             </button>
             <ul class="nav-links" id="nav-links">
-                <li><a href="area-do-aluno.php">Voltar</a></li>
-                <li><a href="logout.php">Sair</a></li>
+                <li><a href="../area-do-aluno/area-do-aluno.php">Voltar</a></li>
+                <li><a href="../logout/logout.php">Sair</a></li>
             </ul>
         </nav>
     </header>
@@ -148,7 +148,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["q1"])) {
         <?php endif; ?>
     </div>
 
-    <script src="js/script.js"></script>
+    <script src="../js/script.js"></script>
 </body>
 
 </html>

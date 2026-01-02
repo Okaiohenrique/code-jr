@@ -1,6 +1,6 @@
 <?php
 session_start();
-include_once('conexao.php');
+include_once('../conexao.php');
 
 if (isset($_POST['submit'])) {
     $email = $_POST['email'];
@@ -41,19 +41,21 @@ if (isset($_POST['submit'])) {
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
-    <link rel="stylesheet" href="css/login.css">
-     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
 </head>
+
 <body>
     <header>
         <nav class="navbar">
-            <div class="logo"><a href="Index.php">CODE-JR</a></div>
+            <div class="logo"><a href="../index.php">CODE-JR</a></div>
             <!-- Botão com três linhas -->
             <button class="hamburger" id="hamburger">
                 <span class="bar"></span>
@@ -61,29 +63,30 @@ if (isset($_POST['submit'])) {
                 <span class="bar"></span>
             </button>
             <ul class="nav-links" id="nav-links">
-                <li><a href="quem-somos.php">Quem Somos</a></li>
+                <li><a href="../quem-somos/quem-somos.php">Quem Somos</a></li>
                 <li><a href="login.php">Login</a></li>
-                <li><a href="inscreva-se.php">Inscreva-se</a></li>
+                <li><a href="../inscrevese-se/inscreva-se.php">Inscreva-se</a></li>
             </ul>
         </nav>
     </header>
-     <main class="login-container">
+    <main class="login-container">
         <h2>Login</h2>
-      <form id="login-form" method="POST">
-    <label for="email">E-mail:</label>
-    <input type="email" id="email" name="email" required>
+        <form id="login-form" method="POST">
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
 
-    <label for="senha">Senha:</label>
-    <input type="password" id="senha" name="senha" required>
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" required>
 
-<form action="area-do-aluno.php" method="post">
-  <button class="btn" type="submit" name="submit">Entrar</button>
-</form>
+            <form action="../area-do-aluno/area-do-aluno.php" method="post">
+                <button class="btn" type="submit" name="submit">Entrar</button>
+            </form>
 
 
-</form>
+        </form>
 
     </main>
-    <script src="js/script.js"></script>
+    <script src="../js/script.js"></script>
 </body>
+
 </html>

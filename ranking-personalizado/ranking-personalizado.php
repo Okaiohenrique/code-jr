@@ -44,7 +44,7 @@ $resultMes = $conn->query($queryMes);
 <head>
     <meta charset="UTF-8">
     <title>Ranking Personalizado</title>
-    <link rel="stylesheet" href="css/jog0.css">
+    <link rel="stylesheet" href="../css/jog0.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
@@ -92,7 +92,7 @@ $resultMes = $conn->query($queryMes);
             <?php endwhile; ?>
         </table>
 
-        <br><button onclick="window.location.href='jog0.php'">Voltar ao Jogo</button>
+        <br><button onclick="window.location.href='../jog0/jog0.php'">Voltar ao Jogo</button>
     </div>
 </body>
 </html>

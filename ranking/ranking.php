@@ -26,7 +26,7 @@
     }
     ?>
 
-    <button onclick="window.location.href='jog0.php'">🔙 Voltar ao Jogo</button>
+    <button onclick="window.location.href='../jog0/jog0.php'">🔙 Voltar ao Jogo</button>
 </div>
 </body>
 </html>

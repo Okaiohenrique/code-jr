@@ -3,7 +3,7 @@ $servidor = "localhost";
 $usuario = "root";
 $senha = "";
 $dbname = "codejr";
-$porta = 3306; // Altere se necessário
+$porta = 3306;
 
 $conn = new mysqli($servidor, $usuario, $senha, $dbname);
 

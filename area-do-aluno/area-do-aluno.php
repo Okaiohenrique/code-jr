@@ -44,7 +44,7 @@ $foto = !empty($user['foto_perfil']) ? 'uploads/' . $user['foto_perfil'] : 'uplo
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Área do Aluno</title>
-    <link rel="stylesheet" href="css/area-do-aluno.css" />
+    <link rel="stylesheet" href="../css/area-do-aluno.css" />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
 </head>
@@ -52,17 +52,17 @@ $foto = !empty($user['foto_perfil']) ? 'uploads/' . $user['foto_perfil'] : 'uplo
 <body>
     <header>
         <nav class="navbar">
-            <div class="logo"><a href="index.php">CODE-JR</a></div>
+            <div class="logo"><a href="../index.php">CODE-JR</a></div>
             <button class="hamburger" id="hamburger">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
             </button>
             <ul class="nav-links" id="nav-links">
-                <li><a href="quem-somos.php">Quem Somos</a></li>
-                <li><a href="area-do-aluno.php">Área do Aluno</a></li>
-                 <li><a href="jogos.php">Jogar</a></li>
-                <li><a href="logout.php">Sair</a></li>
+                <li><a href="../quem-somos/quem-somos.php">Quem Somos</a></li>
+                <li><a href="../area-do-aluno/area-do-aluno.php">Área do Aluno</a></li>
+                 <li><a href="../jogos/jogos.php">Jogar</a></li>
+                <li><a href="../logout/logout.php">Sair</a></li>
             </ul>
         </nav>
     </header>
@@ -85,7 +85,7 @@ $foto = !empty($user['foto_perfil']) ? 'uploads/' . $user['foto_perfil'] : 'uplo
     </main>
     
 
-    <script src="js/script.js"></script>
+    <script src="../js/script.js"></script>
 </body>
 
 </html>

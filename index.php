@@ -1,3 +1,5 @@
+<?php
+?>
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -23,19 +25,19 @@
                 <span class="bar"></span>
             </button>
             <ul class="nav-links" id="nav-links">
-                <li><a href="quem-somos.php">Quem Somos</a></li>
-                <li><a href="login.php">Login</a></li>
-                <li><a href="inscreva-se.php">Inscreva-se</a></li>
+                <li><a href="quem-somos/quem-somos.php">Quem Somos</a></li>
+                <li><a href="login/login.php">Login</a></li>
+                <li><a href="inscrevese-se/inscreva-se.php">Inscreva-se</a></li>
             </ul>
         </nav>
     </header>
-     <main>
+    <main>
         <div class="jogar-button" id="jogarButton">
-            <h1><a href="login.php">Jogar</a></h1>
+            <h1><a href="login/login.php">Jogar</a></h1>
         </div>
     </main>
     <script src="js/script.js"></script>
-   
+
 </body>
 
 </html>
